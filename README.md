@@ -1,70 +1,133 @@
-<h1 align="center">Juan Pablo Sarobe</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Full Stack Developer &nbsp;·&nbsp; Entrepreneur &nbsp;·&nbsp; Neuquén, Argentina 🇦🇷</strong>
-</p>
+# Juan Pablo Sarobe
 
-<p align="center">
-  <a href="mailto:jp.sarobe@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jp.sarobe%40gmail.com-blue?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.fullcontrolgps.com.ar" target="_blank">
-    <img src="https://img.shields.io/badge/Company-FullControlGPS-0078D4?style=flat-square&logo=google-maps&logoColor=white" />
-  </a>
-  <a href="https://github.com/juanPabloSarobe" target="_blank">
-    <img src="https://img.shields.io/github/followers/juanPabloSarobe?label=Follow&style=flat-square&logo=github" />
-  </a>
-</p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=0078D4&center=true&vCenter=true&width=500&lines=Full+Stack+Developer+MERN+%26+PERN;React+%7C+React+Native+%7C+Node.js;Entrepreneur+%26+Product+Builder;Neuqu%C3%A9n%2C+Argentina+🇦🇷)](https://git.io/typing-svg)
+
+<a href="mailto:jp.sarobe@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-jp.sarobe%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.fullcontrolgps.com.ar" target="_blank">
+  <img src="https://img.shields.io/badge/FullControlGPS-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</a>
+<a href="https://github.com/juanPabloSarobe" target="_blank">
+  <img src="https://img.shields.io/github/followers/juanPabloSarobe?label=Follow&style=for-the-badge&logo=github&color=181717" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=juanPabloSarobe&style=for-the-badge&color=0078D4" />
+
+</div>
 
 ---
+
+<details open>
+<summary>🇺🇸 English</summary>
 
 ## About me
 
-I'm a Business Administration graduate who became a software developer to build the tools I needed to run my own company. I founded and lead **[FullControlGPS](https://www.fullcontrolgps.com.ar)**, a fleet tracking platform operating in Patagonia — and I write most of the code myself.
+I'm a **Business Administration graduate** who became a software developer to build the tools I needed to run my own company. I founded and lead **[FullControlGPS](https://www.fullcontrolgps.com.ar)**, a GPS fleet tracking SaaS operating in Patagonia — and I write most of the code myself.
 
-I build full-stack products that solve real business problems: from React interfaces and React Native mobile apps to SQL databases and Node.js backends. Currently expanding into AWS and AI integrations.
+I build complete products end-to-end: from responsive React web interfaces and cross-platform React Native mobile apps, to robust Node.js/Express backends connected to both MongoDB and PostgreSQL databases. I'm equally comfortable thinking about business problems and translating them into scalable software solutions.
+
+- 🚀 **MERN Stack** — MongoDB · Express · React · Node.js
+- 🐘 **PERN Stack** — PostgreSQL · Express · React · Node.js
+- 📱 **Mobile** — React Native (iOS & Android)
+- ☁️ **Growing into** — AWS cloud services & AI integrations
+- 🏢 **Founder** — FullControlGPS (fleet management SaaS)
+
+</details>
+
+<details>
+<summary>🇦🇷 Español</summary>
+
+## Sobre mí
+
+Soy **Licenciado en Administración de Empresas** que se convirtió en desarrollador de software para construir las herramientas que necesitaba para gestionar su propia empresa. Fundé y lidero **[FullControlGPS](https://www.fullcontrolgps.com.ar)**, un SaaS de seguimiento de flotas GPS que opera en la Patagonia — y escribo la mayor parte del código yo mismo.
+
+Construyo productos completos de punta a punta: desde interfaces web React responsivas y aplicaciones móviles multiplataforma con React Native, hasta backends robustos en Node.js/Express conectados tanto a MongoDB como a PostgreSQL. Me siento cómodo tanto pensando en problemas de negocio como traduciéndolos en soluciones de software escalables.
+
+- 🚀 **Stack MERN** — MongoDB · Express · React · Node.js
+- 🐘 **Stack PERN** — PostgreSQL · Express · React · Node.js
+- 📱 **Mobile** — React Native (iOS & Android)
+- ☁️ **Creciendo hacia** — Servicios cloud AWS e integraciones de IA
+- 🏢 **Fundador** — FullControlGPS (SaaS de gestión de flotas)
+
+</details>
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
+
+<div align="center">
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,redux,vite)](https://skillicons.dev)
 
-**Backend & Data**
+**Mobile**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=react)](https://skillicons.dev)
+`React Native`
 
-**Cloud & AI**
+**Backend**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![AI](https://img.shields.io/badge/AI_Integrations-412991?style=flat-square&logo=openai&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,python)](https://skillicons.dev)
 
----
+**Databases**
 
-## GitHub Stats
+[![My Skills](https://skillicons.dev/icons?i=mongodb,postgres,mysql)](https://skillicons.dev)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juanPabloSarobe&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanPabloSarobe&layout=compact&theme=default&hide_border=true" height="150" />
-</p>
+**Cloud & Tools**
+
+[![My Skills](https://skillicons.dev/icons?i=aws,git,github,vscode,linux,docker)](https://skillicons.dev)
+
+</div>
 
 ---
 
-## What I'm working on
+## 📊 GitHub Stats
 
-- Scaling **FullControlGPS** — GPS fleet management SaaS for SMBs in Argentina
-- Building mobile-first experiences with **React Native**
-- Exploring **AWS** services and **AI** to automate business workflows
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=juanPabloSarobe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanPabloSarobe&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=juanPabloSarobe&theme=tokyonight&hide_border=true" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juanPabloSarobe&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
 
 ---
 
-<p align="center">
-  <em>I build because I need. I ship because it matters.</em>
-</p>
+## 🚀 What I'm building / En qué estoy trabajando
+
+| Project | Description | Stack |
+|---|---|---|
+| **[FullControlGPS](https://www.fullcontrolgps.com.ar)** | GPS fleet tracking SaaS for SMBs in Patagonia | PERN · React · Node.js |
+| **FullControlGPS Mobile** | Cross-platform companion app for fleet operators | React Native |
+| **AI Workflow Tools** | Internal automation tools using LLM APIs | Node.js · AWS · AI |
+
+---
+
+## 💡 Skills at a glance / Habilidades en resumen
+
+```
+Full Stack Web       ████████████████████  MERN & PERN
+Mobile Development   ████████████████░░░░  React Native
+Backend / APIs       ██████████████████░░  Node.js · Express · REST
+Databases            █████████████████░░░  MongoDB · PostgreSQL · MySQL
+Cloud (AWS)          ████████████░░░░░░░░  Growing
+AI Integrations      ██████████░░░░░░░░░░  Growing
+Business / Product   ████████████████████  10+ years entrepreneurship
+```
+
+---
+
+<div align="center">
+  <em>"I build because I need. I ship because it matters."</em>
+  <br/><br/>
+  <em>"Construyo porque lo necesito. Lanzo porque importa."</em>
+</div>
